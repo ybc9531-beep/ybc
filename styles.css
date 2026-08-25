@@ -322,6 +322,31 @@ li {
   font-weight: 700;
 }
 
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 26px clamp(20px, 5vw, 72px);
+  border-top: 1px solid var(--line);
+  background: var(--white);
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.site-footer a {
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 @media (max-width: 980px) {
   .hero,
   .split,
@@ -356,6 +381,11 @@ li {
   .summary-band,
   .capability-grid {
     grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .hero-media img {
